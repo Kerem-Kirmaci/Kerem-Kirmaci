@@ -46,8 +46,8 @@
 <tr>
 <td width="50%" valign="top">
 <p align="center"><img src="gorsel/sahne-video.webp" height="236" alt="Açık havada çekim seti, monitörde videolar"></p>
-<b>Video ve hareketli grafik</b>
-<br>Yapay zekâ ile ürettiğim görüntüleri kurgulayıp hareketli grafik ekleyerek işletmelere reklam ve tanıtım videoları hazırlıyorum.
+<b>Video ve motion grafik</b>
+<br>Yapay zekâ ile ürettiğim görüntüleri kurgulayıp motion grafik ekleyerek işletmelere reklam ve tanıtım videoları hazırlıyorum.
 <br><sub>▶ <a href="https://www.instagram.com/kervankahvetr/">@kervankahvetr</a> · <a href="https://www.instagram.com/akdogulojistik/">@akdogulojistik</a></sub>
 </td>
 <td width="50%" valign="top">
