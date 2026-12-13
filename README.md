@@ -10,7 +10,7 @@
 
 <br>
 
-<img src="gorsel/pencere-kirel.gif" width="100%" alt="Kirel ön muhasebe ekranları">
+<p align="center"><img src="gorsel/sahne-kirel.webp" alt="Kirel: kafe kasasında akşam kapanışı, ekranda Kirel"></p>
 
 ### Kirel · ön muhasebe
 
@@ -22,7 +22,7 @@ Bir restoran işletmesinin ön muhasebe sistemi: her akşam kasa kapanışı, e-
 
 <br>
 
-<img src="gorsel/pencere-is-takip.gif" width="100%" alt="Akdoğu iş takip paneli ekranları">
+<p align="center"><img src="gorsel/sahne-is-takip.webp" alt="Liman sahası: saha ofisinde iş takip paneli, ISO tanklı tır"></p>
 
 ### İş takip · Akdoğu Lojistik
 
@@ -34,7 +34,7 @@ Mersin'in en büyük lojistik firmalarından biri günlük iş akışını bu pa
 
 <br>
 
-<img src="gorsel/pencere-navlun.gif" width="100%" alt="Navlun teklif ve fiyatlama ekranları">
+<p align="center"><img src="gorsel/sahne-navlun.webp" alt="Otoyol, gişe ve panoda Navlun; yolda konteyner tırı"></p>
 
 ### Navlun · teklif ve fiyatlama
 
@@ -46,7 +46,7 @@ Aynı firmanın konteyner taşıma tekliflerini hesapladığı araç: teklifi da
 
 <br>
 
-<img src="gorsel/pencere-kervan.gif" width="100%" alt="Kervan Kahve web sitesi">
+<p align="center"><img src="gorsel/sahne-kervan.webp" alt="Kervan Kahve toptan deposunda sevkiyat, tablette kervankahve.com"></p>
 
 ### Kervan Kahve · web sitesi ve sosyal medya
 
@@ -64,15 +64,19 @@ Yapay zekâ ile ürettiğim görüntüleri kurgulayıp hareketli grafik ekleyere
 
 *I edit AI-generated footage and add motion graphics to make ads and promo films for businesses.*
 
-<img src="gorsel/pencere-reels.webp" width="100%" alt="Video ve hareketli grafik işleri">
+<p align="center"><img src="gorsel/sahne-video.webp" alt="Açık havada çekim seti, monitörde videolar"></p>
 
-▶ Instagram'da izle / watch: [Kervan · stant Reels'i](https://www.instagram.com/reel/Dgsfqg8tADS/) · [Kervan · Günün kombini: mocha](https://www.instagram.com/reel/Dfq8iaHNwJ0/) · [Kervan · şurup kolajı](https://www.instagram.com/reel/De4rG6nBYt-/) · [Akdoğu · teklif formu tanıtımı](https://www.instagram.com/reel/DgzQLd7A_Hy/)
+<p align="center"><img src="gorsel/sahne-videolar.webp" alt="Videolar: televizyonda ve telefonlarda"></p>
+
+<p align="center"><sub>Ramazan şenliği videosu · Kervan stant Reels'i · Günün kombini: mocha · şurup kolajı · Akdoğu çizimli yol · teklif formu tanıtımı</sub></p>
+
+▶ Instagram'da izle / watch: [Kervan Kahve](https://www.instagram.com/kervankahvetr/) · [Akdoğu Lojistik](https://www.instagram.com/akdogulojistik/)
 
 <br>
 
 ### Donanım · Hardware
 
-<img src="gorsel/pencere-donanim.svg" width="100%" alt="ESP32">
+<p align="center"><img src="gorsel/sahne-soguk-depo.webp" alt="Soğutmalı konteynerde ESP32 sıcaklık sensörü"></p>
 
 **SMARTROLL** · bitirme projesi: yüz tanıma ve BLE ile derste yoklama. Beş kişilik ekipte ESP32 ve BLE tarafı benimdi.
 
