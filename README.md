@@ -5,7 +5,7 @@
 <p align="center"><b>İşletmelerin her gün kullandığı yazılımları kurup canlıda tutuyorum.</b><br><sub><i>I build and run the software businesses use every day.</i></sub></p>
 
 <p align="center">
-  <img src="gorsel/kisaca.svg" width="100%" alt="Hakkımda: şu an full stack yazılım geliştirici; hizmetler: ön muhasebe yazılımı, iş takip yazılımı, web sitesi; müşteriler: restoran, lojistik şirketi, kahve toptancısı; video: reklam ve tanıtım videoları, sosyal medya yönetimi, motion graphics; donanım: ESP32, BLE; eğitim: Başkent Üniversitesi Bilgisayar Mühendisliği 2026">
+  <img src="gorsel/kisaca.svg" width="100%" alt="Hakkımda: şu an full stack yazılım geliştirici; hizmetler: ön muhasebe yazılımı, iş takip yazılımı, web sitesi; müşteriler: restoran, lojistik şirketi, kahve toptancısı; video: reklam ve tanıtım videoları, sosyal medya yönetimi, motion grafik; donanım: ESP32, BLE; eğitim: Başkent Üniversitesi Bilgisayar Mühendisliği 2026">
 </p>
 
 <p align="center">
@@ -46,8 +46,8 @@
 <tr>
 <td width="50%" valign="top">
 <p align="center"><img src="gorsel/sahne-video.webp" height="236" alt="Açık havada çekim seti, monitörde videolar"></p>
-<b>Video ve motion graphics</b>
-<br>Yapay zekâ ile ürettiğim görüntüleri kurgulayıp motion graphics ekleyerek işletmelere reklam ve tanıtım videoları hazırlıyorum.
+<b>Video ve motion grafik</b>
+<br>Yapay zekâ ile ürettiğim görüntüleri kurgulayıp motion grafik ekleyerek işletmelere reklam ve tanıtım videoları hazırlıyorum.
 <br><sub>▶ <a href="https://www.instagram.com/kervankahvetr/">@kervankahvetr</a> · <a href="https://www.instagram.com/akdogulojistik/">@akdogulojistik</a></sub>
 </td>
 <td width="50%" valign="top">
